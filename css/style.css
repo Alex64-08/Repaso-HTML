@@ -1,0 +1,111 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+nav{
+    background-color: black;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color: rgb(151, 151, 151);
+    background-color: rgb(41, 41, 41);
+    transition: 0.3s;
+}
+
+.Logo{
+    width: 120px;
+}
+
+.banner{
+    min-height: 200px;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.azul{
+    background-color: rgb(70, 100, 117);
+}
+
+.beige{
+    background-color: rgb(219, 219, 142);
+}
+
+.textoBlanco{
+    color: white;
+}
+
+.parrafo{
+    font-size: 16px;
+}
+
+.boton{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 17px;
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+.boton:hover{
+    color: rgb(41, 41, 41);
+    background-color: rgb(151, 151, 151);
+    transition: 0.3s;
+}
+
+.info{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(70, 100, 117);
+    color: white;
+    font-size: 16px;
+    padding: 30px;
+}
+
+.img{
+    width: 400px;
+    margin: 25px;
+}
+
+.info h1{
+    font-size: 25px;
+}
+
+.info div{
+    margin: 25px;
+}
+
+footer{
+    background-color: black;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+
+footer p{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
